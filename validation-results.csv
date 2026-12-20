@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,Vivado_T08
+T02,Missing or empty input,Invalid,Missing input flagged,PASS,Input_validation_test
+T03,Constraint violation,Reject invalid input,Input A = 2 rejected,PASS,Range_validation_test
